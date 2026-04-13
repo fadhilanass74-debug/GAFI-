@@ -1,0 +1,13 @@
+{
+  "threshold_method": "iqr",
+  "thresholds": {
+    "low_medium": 0.3801,
+    "medium_high": 0.5651
+  },
+  "total": 650,
+  "HIGH": 53,
+  "MEDIUM": 47,
+  "LOW": 550,
+  "HIGH_pct": 8.2,
+  "MEDIUM_pct": 7.2
+}

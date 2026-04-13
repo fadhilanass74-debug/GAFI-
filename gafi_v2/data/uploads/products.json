@@ -1,0 +1,1352 @@
+[
+  {
+    "product_id": "PRD00000",
+    "name": "Product 0",
+    "category": "Hardware",
+    "price_fcfa": 340634.37,
+    "stock_qty": 814,
+    "sold_qty": 288,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00001",
+    "name": "Product 1",
+    "category": "Hardware",
+    "price_fcfa": 349544.92,
+    "stock_qty": 3287,
+    "sold_qty": 269,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00002",
+    "name": "Product 2",
+    "category": "Electronics",
+    "price_fcfa": 95633.72,
+    "stock_qty": 831,
+    "sold_qty": 23,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00003",
+    "name": "Product 3",
+    "category": "Electronics",
+    "price_fcfa": 104121.46,
+    "stock_qty": 3440,
+    "sold_qty": 453,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00004",
+    "name": "Product 4",
+    "category": "Software",
+    "price_fcfa": 433345.07,
+    "stock_qty": 728,
+    "sold_qty": 109,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00005",
+    "name": "Product 5",
+    "category": "Hardware",
+    "price_fcfa": 42850.77,
+    "stock_qty": 2570,
+    "sold_qty": 446,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00006",
+    "name": "Product 6",
+    "category": "Hardware",
+    "price_fcfa": 2105.94,
+    "stock_qty": 4153,
+    "sold_qty": 204,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00007",
+    "name": "Product 7",
+    "category": "Electronics",
+    "price_fcfa": 93443.74,
+    "stock_qty": 453,
+    "sold_qty": 442,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00008",
+    "name": "Product 8",
+    "category": "Hardware",
+    "price_fcfa": 268469.73,
+    "stock_qty": 2832,
+    "sold_qty": 205,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00009",
+    "name": "Product 9",
+    "category": "Electronics",
+    "price_fcfa": 379950.83,
+    "stock_qty": 435,
+    "sold_qty": 120,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00010",
+    "name": "Product 10",
+    "category": "Electronics",
+    "price_fcfa": 38022.61,
+    "stock_qty": 4819,
+    "sold_qty": 206,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00011",
+    "name": "Product 11",
+    "category": "Software",
+    "price_fcfa": 113178.1,
+    "stock_qty": 3775,
+    "sold_qty": 120,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00012",
+    "name": "Product 12",
+    "category": "Software",
+    "price_fcfa": 302209.28,
+    "stock_qty": 3040,
+    "sold_qty": 56,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00013",
+    "name": "Product 13",
+    "category": "Hardware",
+    "price_fcfa": 390196.5,
+    "stock_qty": 4968,
+    "sold_qty": 53,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00014",
+    "name": "Product 14",
+    "category": "Electronics",
+    "price_fcfa": 113077.51,
+    "stock_qty": 4141,
+    "sold_qty": 78,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00015",
+    "name": "Product 15",
+    "category": "Electronics",
+    "price_fcfa": 275660.49,
+    "stock_qty": 2569,
+    "sold_qty": 25,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00016",
+    "name": "Product 16",
+    "category": "Software",
+    "price_fcfa": 141225.53,
+    "stock_qty": 3980,
+    "sold_qty": 126,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00017",
+    "name": "Product 17",
+    "category": "Hardware",
+    "price_fcfa": 185024.75,
+    "stock_qty": 3580,
+    "sold_qty": 241,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00018",
+    "name": "Product 18",
+    "category": "Electronics",
+    "price_fcfa": 10566.04,
+    "stock_qty": 1736,
+    "sold_qty": 196,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00019",
+    "name": "Product 19",
+    "category": "Hardware",
+    "price_fcfa": 214269.5,
+    "stock_qty": 3918,
+    "sold_qty": 237,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00020",
+    "name": "Product 20",
+    "category": "Hardware",
+    "price_fcfa": 448808.02,
+    "stock_qty": 129,
+    "sold_qty": 363,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00021",
+    "name": "Product 21",
+    "category": "Hardware",
+    "price_fcfa": 433868.09,
+    "stock_qty": 131,
+    "sold_qty": 497,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00022",
+    "name": "Product 22",
+    "category": "Hardware",
+    "price_fcfa": 375804.58,
+    "stock_qty": 70,
+    "sold_qty": 46,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00023",
+    "name": "Product 23",
+    "category": "Electronics",
+    "price_fcfa": 278291.4,
+    "stock_qty": 3268,
+    "sold_qty": 24,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00024",
+    "name": "Product 24",
+    "category": "Electronics",
+    "price_fcfa": 15706.57,
+    "stock_qty": 4353,
+    "sold_qty": 390,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00025",
+    "name": "Product 25",
+    "category": "Software",
+    "price_fcfa": 260284.22,
+    "stock_qty": 4488,
+    "sold_qty": 213,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00026",
+    "name": "Product 26",
+    "category": "Hardware",
+    "price_fcfa": 199929.63,
+    "stock_qty": 473,
+    "sold_qty": 290,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00027",
+    "name": "Product 27",
+    "category": "Hardware",
+    "price_fcfa": 359838.23,
+    "stock_qty": 59,
+    "sold_qty": 328,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00028",
+    "name": "Product 28",
+    "category": "Software",
+    "price_fcfa": 239264.67,
+    "stock_qty": 3884,
+    "sold_qty": 165,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00029",
+    "name": "Product 29",
+    "category": "Electronics",
+    "price_fcfa": 290843.62,
+    "stock_qty": 712,
+    "sold_qty": 150,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00030",
+    "name": "Product 30",
+    "category": "Hardware",
+    "price_fcfa": 470353.24,
+    "stock_qty": 576,
+    "sold_qty": 166,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00031",
+    "name": "Product 31",
+    "category": "Software",
+    "price_fcfa": 230974.73,
+    "stock_qty": 3781,
+    "sold_qty": 85,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00032",
+    "name": "Product 32",
+    "category": "Software",
+    "price_fcfa": 7640.27,
+    "stock_qty": 777,
+    "sold_qty": 493,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00033",
+    "name": "Product 33",
+    "category": "Software",
+    "price_fcfa": 100573.83,
+    "stock_qty": 1059,
+    "sold_qty": 88,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00034",
+    "name": "Product 34",
+    "category": "Software",
+    "price_fcfa": 367890.82,
+    "stock_qty": 1235,
+    "sold_qty": 403,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00035",
+    "name": "Product 35",
+    "category": "Hardware",
+    "price_fcfa": 464570.97,
+    "stock_qty": 652,
+    "sold_qty": 161,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00036",
+    "name": "Product 36",
+    "category": "Software",
+    "price_fcfa": 454722.42,
+    "stock_qty": 986,
+    "sold_qty": 414,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00037",
+    "name": "Product 37",
+    "category": "Hardware",
+    "price_fcfa": 290576.56,
+    "stock_qty": 542,
+    "sold_qty": 328,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00038",
+    "name": "Product 38",
+    "category": "Electronics",
+    "price_fcfa": 251387.78,
+    "stock_qty": 544,
+    "sold_qty": 138,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00039",
+    "name": "Product 39",
+    "category": "Electronics",
+    "price_fcfa": 49436.2,
+    "stock_qty": 3799,
+    "sold_qty": 68,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00040",
+    "name": "Product 40",
+    "category": "Electronics",
+    "price_fcfa": 361680.63,
+    "stock_qty": 4358,
+    "sold_qty": 35,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00041",
+    "name": "Product 41",
+    "category": "Electronics",
+    "price_fcfa": 108870.28,
+    "stock_qty": 1190,
+    "sold_qty": 304,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00042",
+    "name": "Product 42",
+    "category": "Electronics",
+    "price_fcfa": 194045.67,
+    "stock_qty": 586,
+    "sold_qty": 407,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00043",
+    "name": "Product 43",
+    "category": "Electronics",
+    "price_fcfa": 237980.95,
+    "stock_qty": 3292,
+    "sold_qty": 371,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00044",
+    "name": "Product 44",
+    "category": "Hardware",
+    "price_fcfa": 53753.69,
+    "stock_qty": 482,
+    "sold_qty": 155,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00045",
+    "name": "Product 45",
+    "category": "Hardware",
+    "price_fcfa": 77421.13,
+    "stock_qty": 1731,
+    "sold_qty": 190,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00046",
+    "name": "Product 46",
+    "category": "Software",
+    "price_fcfa": 375401.2,
+    "stock_qty": 4173,
+    "sold_qty": 94,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00047",
+    "name": "Product 47",
+    "category": "Software",
+    "price_fcfa": 174369.95,
+    "stock_qty": 3789,
+    "sold_qty": 480,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00048",
+    "name": "Product 48",
+    "category": "Software",
+    "price_fcfa": 110910.57,
+    "stock_qty": 70,
+    "sold_qty": 274,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00049",
+    "name": "Product 49",
+    "category": "Electronics",
+    "price_fcfa": 150477.25,
+    "stock_qty": 457,
+    "sold_qty": 134,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00050",
+    "name": "Product 50",
+    "category": "Electronics",
+    "price_fcfa": 282834.71,
+    "stock_qty": 2884,
+    "sold_qty": 280,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00051",
+    "name": "Product 51",
+    "category": "Software",
+    "price_fcfa": 250953.05,
+    "stock_qty": 161,
+    "sold_qty": 255,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00052",
+    "name": "Product 52",
+    "category": "Software",
+    "price_fcfa": 106244.67,
+    "stock_qty": 279,
+    "sold_qty": 102,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00053",
+    "name": "Product 53",
+    "category": "Electronics",
+    "price_fcfa": 479574.39,
+    "stock_qty": 632,
+    "sold_qty": 290,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00054",
+    "name": "Product 54",
+    "category": "Software",
+    "price_fcfa": 284814.11,
+    "stock_qty": 4392,
+    "sold_qty": 457,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00055",
+    "name": "Product 55",
+    "category": "Electronics",
+    "price_fcfa": 84997.21,
+    "stock_qty": 4218,
+    "sold_qty": 487,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00056",
+    "name": "Product 56",
+    "category": "Electronics",
+    "price_fcfa": 176121.55,
+    "stock_qty": 1694,
+    "sold_qty": 179,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00057",
+    "name": "Product 57",
+    "category": "Hardware",
+    "price_fcfa": 222277.58,
+    "stock_qty": 914,
+    "sold_qty": 134,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00058",
+    "name": "Product 58",
+    "category": "Hardware",
+    "price_fcfa": 326983.73,
+    "stock_qty": 3373,
+    "sold_qty": 73,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00059",
+    "name": "Product 59",
+    "category": "Software",
+    "price_fcfa": 385786.22,
+    "stock_qty": 2153,
+    "sold_qty": 27,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00060",
+    "name": "Product 60",
+    "category": "Electronics",
+    "price_fcfa": 419285.63,
+    "stock_qty": 3053,
+    "sold_qty": 286,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00061",
+    "name": "Product 61",
+    "category": "Electronics",
+    "price_fcfa": 306529.47,
+    "stock_qty": 4526,
+    "sold_qty": 73,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00062",
+    "name": "Product 62",
+    "category": "Hardware",
+    "price_fcfa": 366793.67,
+    "stock_qty": 363,
+    "sold_qty": 196,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00063",
+    "name": "Product 63",
+    "category": "Hardware",
+    "price_fcfa": 22492.85,
+    "stock_qty": 3806,
+    "sold_qty": 425,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00064",
+    "name": "Product 64",
+    "category": "Electronics",
+    "price_fcfa": 421889.5,
+    "stock_qty": 1464,
+    "sold_qty": 481,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00065",
+    "name": "Product 65",
+    "category": "Electronics",
+    "price_fcfa": 105484.54,
+    "stock_qty": 1085,
+    "sold_qty": 10,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00066",
+    "name": "Product 66",
+    "category": "Hardware",
+    "price_fcfa": 498527.55,
+    "stock_qty": 118,
+    "sold_qty": 462,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00067",
+    "name": "Product 67",
+    "category": "Hardware",
+    "price_fcfa": 13890.62,
+    "stock_qty": 2906,
+    "sold_qty": 129,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00068",
+    "name": "Product 68",
+    "category": "Electronics",
+    "price_fcfa": 459773.36,
+    "stock_qty": 3687,
+    "sold_qty": 383,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00069",
+    "name": "Product 69",
+    "category": "Software",
+    "price_fcfa": 98082.86,
+    "stock_qty": 2240,
+    "sold_qty": 83,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00070",
+    "name": "Product 70",
+    "category": "Hardware",
+    "price_fcfa": 213580.59,
+    "stock_qty": 1314,
+    "sold_qty": 493,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00071",
+    "name": "Product 71",
+    "category": "Hardware",
+    "price_fcfa": 259896.35,
+    "stock_qty": 759,
+    "sold_qty": 148,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00072",
+    "name": "Product 72",
+    "category": "Software",
+    "price_fcfa": 53948.06,
+    "stock_qty": 2283,
+    "sold_qty": 117,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00073",
+    "name": "Product 73",
+    "category": "Electronics",
+    "price_fcfa": 202926.46,
+    "stock_qty": 1931,
+    "sold_qty": 250,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00074",
+    "name": "Product 74",
+    "category": "Electronics",
+    "price_fcfa": 142880.3,
+    "stock_qty": 1496,
+    "sold_qty": 260,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00075",
+    "name": "Product 75",
+    "category": "Hardware",
+    "price_fcfa": 107558.86,
+    "stock_qty": 2443,
+    "sold_qty": 230,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00076",
+    "name": "Product 76",
+    "category": "Software",
+    "price_fcfa": 81283.74,
+    "stock_qty": 3562,
+    "sold_qty": 359,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00077",
+    "name": "Product 77",
+    "category": "Electronics",
+    "price_fcfa": 339525.88,
+    "stock_qty": 2927,
+    "sold_qty": 323,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00078",
+    "name": "Product 78",
+    "category": "Software",
+    "price_fcfa": 423530.63,
+    "stock_qty": 1688,
+    "sold_qty": 17,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00079",
+    "name": "Product 79",
+    "category": "Hardware",
+    "price_fcfa": 227010.05,
+    "stock_qty": 4843,
+    "sold_qty": 372,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00080",
+    "name": "Product 80",
+    "category": "Electronics",
+    "price_fcfa": 368558.18,
+    "stock_qty": 697,
+    "sold_qty": 399,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00081",
+    "name": "Product 81",
+    "category": "Electronics",
+    "price_fcfa": 123989.82,
+    "stock_qty": 3573,
+    "sold_qty": 200,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00082",
+    "name": "Product 82",
+    "category": "Software",
+    "price_fcfa": 12416.97,
+    "stock_qty": 2550,
+    "sold_qty": 322,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00083",
+    "name": "Product 83",
+    "category": "Software",
+    "price_fcfa": 425323.88,
+    "stock_qty": 935,
+    "sold_qty": 242,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00084",
+    "name": "Product 84",
+    "category": "Software",
+    "price_fcfa": 386526.89,
+    "stock_qty": 1976,
+    "sold_qty": 81,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00085",
+    "name": "Product 85",
+    "category": "Hardware",
+    "price_fcfa": 99357.97,
+    "stock_qty": 2098,
+    "sold_qty": 5,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00086",
+    "name": "Product 86",
+    "category": "Electronics",
+    "price_fcfa": 360642.65,
+    "stock_qty": 640,
+    "sold_qty": 203,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00087",
+    "name": "Product 87",
+    "category": "Electronics",
+    "price_fcfa": 360740.86,
+    "stock_qty": 3511,
+    "sold_qty": 298,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00088",
+    "name": "Product 88",
+    "category": "Electronics",
+    "price_fcfa": 216913.18,
+    "stock_qty": 3141,
+    "sold_qty": 18,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00089",
+    "name": "Product 89",
+    "category": "Hardware",
+    "price_fcfa": 274142.07,
+    "stock_qty": 1547,
+    "sold_qty": 377,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00090",
+    "name": "Product 90",
+    "category": "Software",
+    "price_fcfa": 189819.56,
+    "stock_qty": 9,
+    "sold_qty": 452,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00091",
+    "name": "Product 91",
+    "category": "Hardware",
+    "price_fcfa": 198207.04,
+    "stock_qty": 3236,
+    "sold_qty": 73,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00092",
+    "name": "Product 92",
+    "category": "Electronics",
+    "price_fcfa": 404467.4,
+    "stock_qty": 2267,
+    "sold_qty": 96,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00093",
+    "name": "Product 93",
+    "category": "Hardware",
+    "price_fcfa": 202097.75,
+    "stock_qty": 2443,
+    "sold_qty": 487,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00094",
+    "name": "Product 94",
+    "category": "Software",
+    "price_fcfa": 452663.7,
+    "stock_qty": 3996,
+    "sold_qty": 500,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00095",
+    "name": "Product 95",
+    "category": "Software",
+    "price_fcfa": 9931.11,
+    "stock_qty": 1562,
+    "sold_qty": 452,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00096",
+    "name": "Product 96",
+    "category": "Electronics",
+    "price_fcfa": 25320.96,
+    "stock_qty": 3292,
+    "sold_qty": 422,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00097",
+    "name": "Product 97",
+    "category": "Electronics",
+    "price_fcfa": 107313.16,
+    "stock_qty": 4032,
+    "sold_qty": 427,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00098",
+    "name": "Product 98",
+    "category": "Software",
+    "price_fcfa": 49600.41,
+    "stock_qty": 4015,
+    "sold_qty": 485,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00099",
+    "name": "Product 99",
+    "category": "Hardware",
+    "price_fcfa": 488994.79,
+    "stock_qty": 393,
+    "sold_qty": 193,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00100",
+    "name": "Product 100",
+    "category": "Software",
+    "price_fcfa": 91421.35,
+    "stock_qty": 3019,
+    "sold_qty": 225,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00101",
+    "name": "Product 101",
+    "category": "Hardware",
+    "price_fcfa": 221169.56,
+    "stock_qty": 2634,
+    "sold_qty": 448,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00102",
+    "name": "Product 102",
+    "category": "Electronics",
+    "price_fcfa": 45761.29,
+    "stock_qty": 3069,
+    "sold_qty": 33,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00103",
+    "name": "Product 103",
+    "category": "Electronics",
+    "price_fcfa": 72776.6,
+    "stock_qty": 3515,
+    "sold_qty": 114,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00104",
+    "name": "Product 104",
+    "category": "Hardware",
+    "price_fcfa": 145717.81,
+    "stock_qty": 2882,
+    "sold_qty": 467,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00105",
+    "name": "Product 105",
+    "category": "Software",
+    "price_fcfa": 412321.23,
+    "stock_qty": 2234,
+    "sold_qty": 437,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00106",
+    "name": "Product 106",
+    "category": "Software",
+    "price_fcfa": 216470.5,
+    "stock_qty": 3427,
+    "sold_qty": 353,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00107",
+    "name": "Product 107",
+    "category": "Electronics",
+    "price_fcfa": 145537.64,
+    "stock_qty": 1601,
+    "sold_qty": 391,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00108",
+    "name": "Product 108",
+    "category": "Software",
+    "price_fcfa": 118852.69,
+    "stock_qty": 240,
+    "sold_qty": 398,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00109",
+    "name": "Product 109",
+    "category": "Electronics",
+    "price_fcfa": 485850.88,
+    "stock_qty": 2855,
+    "sold_qty": 456,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00110",
+    "name": "Product 110",
+    "category": "Electronics",
+    "price_fcfa": 168441.23,
+    "stock_qty": 1111,
+    "sold_qty": 43,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00111",
+    "name": "Product 111",
+    "category": "Electronics",
+    "price_fcfa": 117710.53,
+    "stock_qty": 2090,
+    "sold_qty": 93,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00112",
+    "name": "Product 112",
+    "category": "Electronics",
+    "price_fcfa": 27138.74,
+    "stock_qty": 3016,
+    "sold_qty": 463,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00113",
+    "name": "Product 113",
+    "category": "Hardware",
+    "price_fcfa": 84562.97,
+    "stock_qty": 3548,
+    "sold_qty": 462,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00114",
+    "name": "Product 114",
+    "category": "Hardware",
+    "price_fcfa": 301523.66,
+    "stock_qty": 78,
+    "sold_qty": 392,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00115",
+    "name": "Product 115",
+    "category": "Electronics",
+    "price_fcfa": 94593.47,
+    "stock_qty": 3990,
+    "sold_qty": 102,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00116",
+    "name": "Product 116",
+    "category": "Hardware",
+    "price_fcfa": 472707.04,
+    "stock_qty": 2253,
+    "sold_qty": 271,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00117",
+    "name": "Product 117",
+    "category": "Hardware",
+    "price_fcfa": 417423.92,
+    "stock_qty": 1439,
+    "sold_qty": 53,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00118",
+    "name": "Product 118",
+    "category": "Software",
+    "price_fcfa": 307699.86,
+    "stock_qty": 814,
+    "sold_qty": 264,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00119",
+    "name": "Product 119",
+    "category": "Electronics",
+    "price_fcfa": 65255.71,
+    "stock_qty": 1809,
+    "sold_qty": 179,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00120",
+    "name": "Product 120",
+    "category": "Electronics",
+    "price_fcfa": 413303.58,
+    "stock_qty": 1142,
+    "sold_qty": 336,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00121",
+    "name": "Product 121",
+    "category": "Hardware",
+    "price_fcfa": 91447.69,
+    "stock_qty": 1941,
+    "sold_qty": 20,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00122",
+    "name": "Product 122",
+    "category": "Software",
+    "price_fcfa": 64044.26,
+    "stock_qty": 2330,
+    "sold_qty": 60,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00123",
+    "name": "Product 123",
+    "category": "Hardware",
+    "price_fcfa": 293767.85,
+    "stock_qty": 4612,
+    "sold_qty": 296,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00124",
+    "name": "Product 124",
+    "category": "Hardware",
+    "price_fcfa": 465847.85,
+    "stock_qty": 4831,
+    "sold_qty": 332,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00125",
+    "name": "Product 125",
+    "category": "Software",
+    "price_fcfa": 170171.65,
+    "stock_qty": 1881,
+    "sold_qty": 409,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00126",
+    "name": "Product 126",
+    "category": "Electronics",
+    "price_fcfa": 376908.55,
+    "stock_qty": 4429,
+    "sold_qty": 375,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00127",
+    "name": "Product 127",
+    "category": "Hardware",
+    "price_fcfa": 234906.0,
+    "stock_qty": 2398,
+    "sold_qty": 460,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00128",
+    "name": "Product 128",
+    "category": "Software",
+    "price_fcfa": 179083.39,
+    "stock_qty": 3383,
+    "sold_qty": 321,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00129",
+    "name": "Product 129",
+    "category": "Hardware",
+    "price_fcfa": 371642.72,
+    "stock_qty": 634,
+    "sold_qty": 29,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00130",
+    "name": "Product 130",
+    "category": "Software",
+    "price_fcfa": 29132.7,
+    "stock_qty": 185,
+    "sold_qty": 389,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00131",
+    "name": "Product 131",
+    "category": "Electronics",
+    "price_fcfa": 56576.81,
+    "stock_qty": 567,
+    "sold_qty": 386,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00132",
+    "name": "Product 132",
+    "category": "Electronics",
+    "price_fcfa": 449385.37,
+    "stock_qty": 901,
+    "sold_qty": 395,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00133",
+    "name": "Product 133",
+    "category": "Software",
+    "price_fcfa": 94948.64,
+    "stock_qty": 2409,
+    "sold_qty": 463,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00134",
+    "name": "Product 134",
+    "category": "Electronics",
+    "price_fcfa": 376957.51,
+    "stock_qty": 482,
+    "sold_qty": 379,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00135",
+    "name": "Product 135",
+    "category": "Software",
+    "price_fcfa": 467764.28,
+    "stock_qty": 2435,
+    "sold_qty": 258,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00136",
+    "name": "Product 136",
+    "category": "Hardware",
+    "price_fcfa": 173742.43,
+    "stock_qty": 4936,
+    "sold_qty": 235,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00137",
+    "name": "Product 137",
+    "category": "Electronics",
+    "price_fcfa": 270154.28,
+    "stock_qty": 789,
+    "sold_qty": 138,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00138",
+    "name": "Product 138",
+    "category": "Hardware",
+    "price_fcfa": 371071.06,
+    "stock_qty": 3976,
+    "sold_qty": 235,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00139",
+    "name": "Product 139",
+    "category": "Electronics",
+    "price_fcfa": 398551.98,
+    "stock_qty": 2523,
+    "sold_qty": 467,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00140",
+    "name": "Product 140",
+    "category": "Electronics",
+    "price_fcfa": 462539.22,
+    "stock_qty": 2244,
+    "sold_qty": 359,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00141",
+    "name": "Product 141",
+    "category": "Electronics",
+    "price_fcfa": 164130.52,
+    "stock_qty": 2283,
+    "sold_qty": 455,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00142",
+    "name": "Product 142",
+    "category": "Hardware",
+    "price_fcfa": 147369.27,
+    "stock_qty": 902,
+    "sold_qty": 249,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00143",
+    "name": "Product 143",
+    "category": "Hardware",
+    "price_fcfa": 482083.14,
+    "stock_qty": 3426,
+    "sold_qty": 54,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00144",
+    "name": "Product 144",
+    "category": "Electronics",
+    "price_fcfa": 287268.53,
+    "stock_qty": 1497,
+    "sold_qty": 386,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00145",
+    "name": "Product 145",
+    "category": "Software",
+    "price_fcfa": 69190.62,
+    "stock_qty": 1174,
+    "sold_qty": 113,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00146",
+    "name": "Product 146",
+    "category": "Software",
+    "price_fcfa": 73749.09,
+    "stock_qty": 4173,
+    "sold_qty": 192,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00147",
+    "name": "Product 147",
+    "category": "Hardware",
+    "price_fcfa": 43361.66,
+    "stock_qty": 1943,
+    "sold_qty": 476,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00148",
+    "name": "Product 148",
+    "category": "Hardware",
+    "price_fcfa": 289920.7,
+    "stock_qty": 854,
+    "sold_qty": 28,
+    "last_restock": "2026-01-01"
+  },
+  {
+    "product_id": "PRD00149",
+    "name": "Product 149",
+    "category": "Software",
+    "price_fcfa": 71044.31,
+    "stock_qty": 2601,
+    "sold_qty": 469,
+    "last_restock": "2026-01-01"
+  }
+]
